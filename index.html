@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlanetCare | Save Earth, Save Future</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">🌍 Planet<span>Care</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#problems">Problems</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#report">Report Issue</a></li>
+            </ul>
+
+            <a href="#report" class="nav-btn">Take Action</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">🌱 TOGETHER FOR A GREENER TOMORROW</p>
+
+            <h1>Small Actions.<br>
+                <span>Big Impact.</span>
+            </h1>
+
+            <p class="hero-description">
+                Protecting our planet starts with you.
+                Discover environmental problems, learn sustainable
+                solutions and take action for a better future.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#problems" class="primary-btn">Explore Problems</a>
+                <a href="#about" class="secondary-btn">Learn More</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="earth">🌎</div>
+            <div class="floating-card">🌿 Save Nature</div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+        <div class="section-heading">
+            <p>ABOUT PLANETCARE</p>
+            <h2>Making Earth a Better Place</h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-icon">🌳</div>
+            <div>
+                <h3>Our Mission</h3>
+                <p>
+                    PlanetCare is an environmental awareness platform
+                    designed to educate people about environmental
+                    problems and encourage sustainable practices.
+                    Our mission is to inspire individuals to take
+                    small steps towards protecting our planet.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environmental Problems -->
+    <section class="problems section" id="problems">
+        <div class="section-heading">
+            <p>UNDERSTAND THE CHALLENGES</p>
+            <h2>Environmental Problems</h2>
+            <span>Learn about the issues affecting our planet.</span>
+        </div>
+
+        <div class="card-container">
+            <div class="problem-card">
+                <div class="card-icon">🌫️</div>
+                <h3>Air Pollution</h3>
+                <p>Harmful gases and smoke reduce air quality and affect living organisms.</p>
+            </div>
+
+            <div class="problem-card">
+                <div class="card-icon">💧</div>
+                <h3>Water Pollution</h3>
+                <p>Waste and chemicals contaminate rivers, lakes and other water sources.</p>
+            </div>
+
+            <div class="problem-card">
+                <div class="card-icon">🗑️</div>
+                <h3>Plastic Waste</h3>
+                <p>Improper plastic disposal harms wildlife and pollutes the environment.</p>
+            </div>
+
+            <div class="problem-card">
+                <div class="card-icon">🌡️</div>
+                <h3>Global Warming</h3>
+                <p>Rising global temperatures create serious environmental challenges.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions -->
+    <section class="solutions section" id="solutions">
+        <div class="section-heading">
+            <p>BE THE CHANGE</p>
+            <h2>Simple Environmental Solutions</h2>
+        </div>
+
+        <div class="solution-container">
+            <div class="solution-item">
+                <span>♻️</span>
+                <h3>Recycle Waste</h3>
+                <p>Separate recyclable materials and dispose of waste properly.</p>
+            </div>
+
+            <div class="solution-item">
+                <span>🌳</span>
+                <h3>Plant Trees</h3>
+                <p>Support greenery and protect existing trees.</p>
+            </div>
+
+            <div class="solution-item">
+                <span>🚰</span>
+                <h3>Save Water</h3>
+                <p>Turn off taps when not needed and avoid water wastage.</p>
+            </div>
+
+            <div class="solution-item">
+                <span>💡</span>
+                <h3>Save Energy</h3>
+                <p>Switch off unused lights and electrical appliances.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eco Tips -->
+    <section class="tips section">
+        <div class="section-heading">
+            <p>DAILY HABITS</p>
+            <h2>Eco-Friendly Tips</h2>
+        </div>
+
+        <div class="tips-box">
+            <div>✓ Carry a reusable water bottle.</div>
+            <div>✓ Avoid unnecessary plastic bags.</div>
+            <div>✓ Use public transport when possible.</div>
+            <div>✓ Switch off unused electrical devices.</div>
+            <div>✓ Keep your surroundings clean.</div>
+        </div>
+    </section>
+
+    <!-- Report Issue -->
+    <section class="report section" id="report">
+        <div class="section-heading">
+            <p>YOUR VOICE MATTERS</p>
+            <h2>Report an Environmental Issue</h2>
+            <span>Help identify problems in your surroundings.</span>
+        </div>
+
+        <form id="reportForm">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="issue">Select Problem</label>
+            <select id="issue" required>
+                <option value="">Choose an issue</option>
+                <option>Air Pollution</option>
+                <option>Water Pollution</option>
+                <option>Plastic Waste</option>
+                <option>Garbage Disposal</option>
+                <option>Water Leakage</option>
+                <option>Other</option>
+            </select>
+
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Enter problem location" required>
+
+            <label for="description">Problem Description</label>
+            <textarea id="description" placeholder="Describe the environmental issue..." required></textarea>
+
+            <button type="submit" class="primary-btn">Submit Report</button>
+
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>🌍 PlanetCare</h2>
+        <p>Small Actions. Big Impact.</p>
+        <p>Protect Nature. Preserve Future.</p>
+        <div class="footer-line"></div>
+        <p class="copyright">© 2026 PlanetCare | Idea Lab Project</p>
+    </footer>
+
+    <script src="scrit.js"></script>
+</body>
+</html>
